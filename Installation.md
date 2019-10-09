@@ -1,6 +1,6 @@
 # Installation
 
-## With composer (the faster way)
+## With composer
 
 ```bash
 $ php composer.phar install ansi-escapes-to-html
