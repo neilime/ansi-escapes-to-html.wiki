@@ -1,6 +1,4 @@
-# Usage
-
-## Composer autoloading
+# Composer autoloading
 
 ```php
 // Composer autoloading
@@ -12,13 +10,13 @@ if (false === (include $sComposerAutoloadPath)) {
 }
 ```
 
-## Initialize Highlighter
+# Initialize Highlighter
 
 ```php
 $highlighter = new \AnsiEscapesToHtml\Highlighter();
 ```
 
-## Convert ANSI to Html
+# Convert ANSI to Html
 
 ```php
 $ansiOutput = 'Default \e[34mBlue';
